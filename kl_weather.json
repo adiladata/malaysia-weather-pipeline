@@ -1,0 +1,19 @@
+{
+    "latitude": 3.1282952,
+    "longitude": 101.68548,
+    "generationtime_ms": 0.02300739288330078,
+    "utc_offset_seconds": 28800,
+    "timezone": "Asia/Kuala_Lumpur",
+    "timezone_abbreviation": "GMT+8",
+    "elevation": 55.0,
+    "current_units": {
+        "time": "iso8601",
+        "interval": "seconds",
+        "temperature_2m": "\u00b0C"
+    },
+    "current": {
+        "time": "2026-12-30T15:30",
+        "interval": 900,
+        "temperature_2m": 29.6
+    }
+}
